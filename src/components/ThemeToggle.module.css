@@ -1,0 +1,16 @@
+.button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: 2px solid #ccc;
+  cursor: pointer;
+}
+
+.dark {
+  background-color: #444;
+  color: #fff;
+}
+
+.light {
+  background-color: #eee;
+  color: #000;
+}
